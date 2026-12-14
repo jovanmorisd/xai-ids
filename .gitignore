@@ -1,0 +1,12 @@
+*.csv
+*.parquet
+*.pkl
+*.joblib
+*.json.gz
+*.pt
+*.pth
+*.safetensors
+*.bin
+.ipynb_checkpoints/
+__pycache__/
+*Similarity_Report*
